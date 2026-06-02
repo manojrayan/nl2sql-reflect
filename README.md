@@ -56,7 +56,7 @@ Without it you just get the final query.
 
 | flag | what it does | default |
 |------|--------------|---------|
-| `--dialect` | target engine: `snowflake`, `bigquery`, `databricks`, `postgres` | `snowflake` |
+| `--dialect` | target engine: `snowflake`, `bigquery`, `databricks`, `postgres`, `redshift` | `snowflake` |
 | `--schema` | path to a file with table DDL / descriptions for grounding | none |
 | `--max-iterations` | how many revise loops before giving up | `3` |
 | `--model` | Anthropic model id | `claude-sonnet-4-6` |
