@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nl2sql-reflect"
+version = "0.1.0"
+description = "Natural-language-to-SQL with a LangGraph self-correction loop"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jeyvinth Manoj Rayan" }]
+keywords = ["langgraph", "llm", "text-to-sql", "reflection", "data-engineering"]
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-anthropic>=0.3.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+nl2sql-reflect = "nl2sql_reflect.__main__:main"
+
+[tool.setuptools]
+packages = ["nl2sql_reflect"]
